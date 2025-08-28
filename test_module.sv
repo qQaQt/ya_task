@@ -31,7 +31,7 @@ bit found;
 logic [3:0] find;
 logic [3:0] match_inx;
 always @(posedge clk_in) begin
-    if (reset_in == 0) begin
+    if (reset_in) begin
         out_reg[0] <= 0;
         out_reg[1] <= 0;
         out_reg[2] <= 0;
